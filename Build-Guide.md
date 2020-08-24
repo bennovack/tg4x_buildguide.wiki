@@ -1,7 +1,12 @@
 1. Credits
-    Original build guide from Mythosmann
-    Board from Mythosmann
-    Microdox by Waffle
+   
+ Original build guide from Mythosmann
+ 
+   Board from Mythosmann
+ 
+   Microdox by Waffle
+
+   Kit built/sold by Boardsource
 
 1. parts
     
